@@ -4978,3 +4978,4 @@ collected_at,status,ok,fail,message
 2026-11-30 06:20:03,ok,121,0,population=121 forecast=1452 road=121 weather=105 commercial=27 parking=62 
 2026-11-30 06:30:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=30 parking=62 
 2026-11-30 06:40:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=34 parking=61 
+2026-11-30 06:50:01,ok,121,0,population=121 forecast=1452 road=121 weather=118 commercial=46 parking=62 
