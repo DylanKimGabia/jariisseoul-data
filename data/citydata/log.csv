@@ -5089,3 +5089,4 @@ collected_at,status,ok,fail,message
 2026-12-01 00:50:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=0 parking=62 
 2026-12-01 01:00:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=42 parking=62 
 2026-12-01 01:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=115 commercial=34 parking=60 
+2026-12-01 01:20:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=31 parking=60 
