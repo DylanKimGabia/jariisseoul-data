@@ -5182,3 +5182,4 @@ collected_at,status,ok,fail,message
 2026-12-01 17:35:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=78 parking=62 
 2026-12-01 17:45:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=76 parking=62 
 2026-12-01 17:55:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=79 parking=61 
+2026-12-01 18:05:01,partial,64,5,"population=64 forecast=768 road=64 weather=63 commercial=59 parking=33 POI071:HTTPConnectionPool(host='openapi.seoul.go.kr', port=8088): R|POI072:HTTPConnectionPool(host='openapi.seoul.go.kr', port=8088): R|POI073:HTTPConnectionPool(host='openapi.seoul.go.kr', port=8088): R|POI074:HTTPConnectionPool(host='openapi.seoul.go.kr', port=8088): R|POI076부터 53곳:시간초과로 건너뜀"
