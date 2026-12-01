@@ -5224,3 +5224,4 @@ collected_at,status,ok,fail,message
 2026-12-02 01:00:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=40 parking=61 
 2026-12-02 01:10:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=36 parking=62 
 2026-12-02 01:20:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=37 parking=60 
+2026-12-02 01:30:38,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=32 parking=62 
