@@ -5515,3 +5515,4 @@ collected_at,status,ok,fail,message
 2026-12-04 00:50:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=47 parking=62 
 2026-12-04 01:00:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=42 parking=59 
 2026-12-04 01:10:22,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=44 parking=62 
+2026-12-04 01:20:13,partial,115,6,population=115 forecast=1380 road=115 weather=114 commercial=33 parking=58 POI001:Expecting value: line 1 column 1 (char 0)|POI002:Expecting value: line 1 column 1 (char 0)|POI009:Expecting value: line 1 column 1 (char 0)|POI010:Expecting value: line 1 column 1 (char 0)|POI011:Expecting value: line 1 column 1 (char 0)|POI014:Expecting value: line 1 column 1 (char 0)
