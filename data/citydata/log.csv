@@ -5457,3 +5457,4 @@ collected_at,status,ok,fail,message
 2026-12-03 15:20:10,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=79 parking=62 
 2026-12-03 15:30:03,partial,117,4,population=117 forecast=1404 road=117 weather=113 commercial=77 parking=62 POI010:Expecting value: line 1 column 1 (char 0)|POI017:Expecting value: line 1 column 1 (char 0)|POI019:Expecting value: line 1 column 1 (char 0)|POI020:Expecting value: line 1 column 1 (char 0)
 2026-12-03 15:40:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=43 parking=61 
+2026-12-03 15:50:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=79 parking=62 
