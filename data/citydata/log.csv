@@ -5483,3 +5483,4 @@ collected_at,status,ok,fail,message
 2026-12-03 19:35:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=80 parking=60 
 2026-12-03 19:45:08,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=82 parking=62 
 2026-12-03 19:55:05,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=81 parking=59 
+2026-12-03 20:05:05,partial,120,1,population=120 forecast=1440 road=120 weather=119 commercial=78 parking=62 POI001:Expecting value: line 1 column 1 (char 0)
