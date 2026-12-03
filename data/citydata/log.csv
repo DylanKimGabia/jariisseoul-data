@@ -5509,3 +5509,4 @@ collected_at,status,ok,fail,message
 2026-12-03 23:50:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=60 parking=62 
 2026-12-04 00:00:03,ok,121,0,population=121 forecast=1452 road=121 weather=118 commercial=57 parking=62 
 2026-12-04 00:10:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=58 parking=62 
+2026-12-04 00:20:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=54 parking=61 
