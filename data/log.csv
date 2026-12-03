@@ -10720,3 +10720,4 @@ collected_at,status,count,message
 2026-12-04 03:10:00,ok,122,total=122
 2026-12-04 03:15:00,error,0,Expecting value: line 1 column 1 (char 0)
 2026-12-04 03:20:00,ok,122,total=122
+2026-12-04 03:25:00,ok,122,total=122
