@@ -5820,3 +5820,4 @@ collected_at,status,ok,fail,message
 2026-12-06 03:00:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=26 parking=62 
 2026-12-06 03:10:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=26 parking=59 
 2026-12-06 03:15:37,ok,121,0,population=121 forecast=1452 road=121 weather=2 commercial=23 parking=60 
+2026-12-06 03:25:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=25 parking=62 
