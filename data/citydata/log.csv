@@ -5715,3 +5715,4 @@ collected_at,status,ok,fail,message
 2026-12-05 09:45:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=70 parking=62 
 2026-12-05 09:55:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=76 parking=62 
 2026-12-05 10:00:55,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=8 parking=62 
+2026-12-05 10:10:01,ok,121,0,population=121 forecast=1452 road=121 weather=114 commercial=68 parking=62 
