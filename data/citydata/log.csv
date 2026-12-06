@@ -5940,3 +5940,4 @@ collected_at,status,ok,fail,message
 2026-12-06 22:40:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=61 parking=61 
 2026-12-06 22:50:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=57 parking=62 
 2026-12-06 23:00:02,ok,121,0,population=121 forecast=1452 road=121 weather=118 commercial=57 parking=62 
+2026-12-06 23:10:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=61 parking=61 
