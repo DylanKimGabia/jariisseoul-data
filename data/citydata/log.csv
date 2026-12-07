@@ -6103,3 +6103,4 @@ collected_at,status,ok,fail,message
 2026-12-08 01:25:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=34 parking=62 
 2026-12-08 01:35:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=28 parking=59 
 2026-12-08 01:45:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=23 parking=62 
+2026-12-08 01:55:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=19 parking=60 
