@@ -6043,3 +6043,4 @@ collected_at,status,ok,fail,message
 2026-12-07 15:35:06,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=79 parking=62 
 2026-12-07 15:45:04,partial,102,2,population=102 forecast=1224 road=102 weather=101 commercial=67 parking=62 POI018:Expecting value: line 1 column 1 (char 0)|POI114부터 18곳:시간초과로 건너뜀
 2026-12-07 15:55:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=77 parking=62 
+2026-12-07 16:05:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=77 parking=62 
