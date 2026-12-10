@@ -6541,3 +6541,4 @@ collected_at,status,ok,fail,message
 2026-12-11 01:25:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=41 parking=62 
 2026-12-11 01:35:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=30 parking=61 
 2026-12-11 01:45:01,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=30 parking=62 
+2026-12-11 01:55:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=30 parking=59 
