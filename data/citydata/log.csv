@@ -6685,3 +6685,4 @@ collected_at,status,ok,fail,message
 2026-12-12 01:05:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=55 parking=62 
 2026-12-12 01:15:03,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=54 parking=60 
 2026-12-12 01:25:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=50 parking=62 
+2026-12-12 01:35:03,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=48 parking=59 
