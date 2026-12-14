@@ -7062,3 +7062,4 @@ collected_at,status,ok,fail,message
 2026-12-14 15:00:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=78 parking=62 
 2026-12-14 15:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=106 commercial=79 parking=62 
 2026-12-14 15:20:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=78 parking=61 
+2026-12-14 15:30:33,error,0,39,population=0 forecast=0 road=0 weather=0 commercial=0 parking=0 POI001:Expecting value: line 1 column 1 (char 0)|POI002:Expecting value: line 1 column 1 (char 0)|POI003:Expecting value: line 1 column 1 (char 0)|POI004:Expecting value: line 1 column 1 (char 0)|POI005:Expecting value: line 1 column 1 (char 0)|POI006:Expecting value: line 1 column 1 (char 0)|POI007:Expecting value: line 1 column 1 (c
