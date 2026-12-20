@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # 수집 루프 (GitHub Actions 작업 하나 안에서 약 5시간 40분 동안 반복)
-# - 주차장: 5분마다  (scripts/collect_parking_realtime.py)
+# - 주차장: 10분마다  (scripts/collect_parking_realtime.py)
 # - 도시데이터: 10분마다 (scripts/collect_citydata_realtime.py)
+# - 12/21~12/27 매 정각: 예측 스냅샷 (실측 수집 성공 시에만, 실패해도 수집 계속)
 # 매 회차 시작 전에 저장소를 최신 상태로 맞추고, 수집 결과를 바로 커밋한다.
 # 끝나면 워크플로가 자기 자신을 다시 실행한다.
 set -u
@@ -45,10 +46,21 @@ while [ "$(date +%s)" -lt "$end" ]; do
   stamp=$(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')
   sync_to_remote || true
 
-  timeout 90 python scripts/collect_parking_realtime.py || echo "주차장 수집 실패 ($stamp)"
-  if [ $((round % 2)) -eq 0 ]; then
-    timeout 240 python scripts/collect_citydata_realtime.py || echo "도시데이터 수집 실패 ($stamp)"
+  if timeout 90 python scripts/collect_parking_realtime.py; then
+    # 정각 이후 5분 이내에만 발행. 예측용 환경 오류는 수집을 중단하지 않는다.
+    minute=${stamp##*:}
+    if [[ "$stamp" > "2026-12-20 23:59" && "$stamp" < "2026-12-28 00:00" ]] && (( 10#$minute < 5 )); then
+      if [[ -n "${PREDICTION_PYTHON:-}" && -x "$PREDICTION_PYTHON" ]]; then
+        timeout 90 "$PREDICTION_PYTHON" scripts/collect_predictions.py --scheduled-hour "${stamp%:*}:00" || echo "예측 저장 실패 ($stamp)"
+      else
+        echo "예측 전용 환경 없음: 주차장 수집은 계속 ($stamp)"
+      fi
+    fi
+  else
+    echo "주차장 수집 실패 ($stamp)"
   fi
+  # 루프가 10분이 되었으므로 도시데이터는 매 회차 실행하여 기존 주기를 유지한다.
+  timeout 240 python scripts/collect_citydata_realtime.py || echo "도시데이터 수집 실패 ($stamp)"
 
   if commit_push "data: $stamp"; then
     fails=0
@@ -63,6 +75,7 @@ while [ "$(date +%s)" -lt "$end" ]; do
 
   round=$((round + 1))
   now=$(date +%s)
-  sleep $(( 300 - now % 300 ))
+  sleep $(( 600 - now % 600 ))
 done
 echo "루프 종료 (총 $round 회)"
+
