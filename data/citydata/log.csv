@@ -8035,3 +8035,4 @@ collected_at,status,ok,fail,message
 2026-12-21 06:50:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=37 parking=62 
 2026-12-21 07:00:04,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=41 parking=62 
 2026-12-21 07:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=55 parking=61 
+2026-12-21 07:20:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=48 parking=60 
