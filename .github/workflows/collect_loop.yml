@@ -1,6 +1,6 @@
-name: "자동 수집 루프 (주차장 5분, 도시데이터 10분)"
+name: "자동 수집 루프 (주차장 10분, 도시데이터 10분)"
 
-# 작업 하나가 약 5시간 40분 동안 켜진 채로 직접 5분마다 수집하고,
+# 작업 하나가 약 5시간 40분 동안 켜진 채로 직접 10분마다 수집하고,
 # 끝나면 자기 자신을 다시 실행한다. GitHub 예약 실행의 지연·누락에 기대지 않기 위함.
 # 아래 schedule은 혹시 루프가 끊겼을 때 다시 깨우는 보조 장치.
 
@@ -32,8 +32,20 @@ jobs:
 
       - run: pip install requests
 
+      # 실측 수집 환경과 분리: 설치 실패해도 기존 수집은 실행한다.
+      - name: Prepare forecast environment
+        continue-on-error: true
+        run: |
+          day=$(TZ=Asia/Seoul date +%F)
+          if [[ "$day" > "2026-12-19" && "$day" < "2026-12-28" ]]; then
+            python -m venv "$RUNNER_TEMP/forecast-venv"
+            "$RUNNER_TEMP/forecast-venv/bin/python" -m pip install -r ml/requirements.txt
+            "$RUNNER_TEMP/forecast-venv/bin/python" -c "import lightgbm, pandas"
+          fi
+
       - name: Collect loop
         env:
+          PREDICTION_PYTHON: ${{ runner.temp }}/forecast-venv/bin/python
           SEOUL_API_KEY: ${{ secrets.SEOUL_API_KEY }}
         # 실행 중에 저장소가 최신으로 바뀌어도 루프 스크립트 자체는 흔들리지 않게 복사본으로 실행
         run: |
@@ -45,3 +57,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run collect_loop.yml --ref main
+

@@ -1,0 +1,28 @@
+name: "예측 기록 검증 (PR, 저장하지 않음)"
+
+on:
+  pull_request:
+    paths:
+      - "scripts/collect_predictions.py"
+      - "scripts/tests/test_collect_predictions.py"
+      - "scripts/run_collect_loop.sh"
+      - ".github/workflows/collect_loop.yml"
+      - ".github/workflows/validate_prediction_archive.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r ml/requirements.txt
+      - run: bash -n scripts/run_collect_loop.sh
+      - run: python -m unittest discover -s scripts/tests -p test_collect_predictions.py -v
+      - name: 기존 모델과 실제 과거 데이터로 저장 없는 예측 점검
+        run: python scripts/collect_predictions.py --check-only
