@@ -8045,3 +8045,4 @@ collected_at,status,ok,fail,message
 2026-12-21 08:30:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=72 parking=62 
 2026-12-21 08:40:02,ok,121,0,population=121 forecast=1452 road=121 weather=117 commercial=71 parking=62 
 2026-12-21 08:50:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=77 parking=62 
+2026-12-21 09:00:03,ok,121,0,population=121 forecast=1452 road=121 weather=7 commercial=76 parking=62 
