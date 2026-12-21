@@ -8060,3 +8060,4 @@ collected_at,status,ok,fail,message
 2026-12-21 11:00:03,ok,121,0,population=121 forecast=1452 road=121 weather=94 commercial=75 parking=62 
 2026-12-21 11:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=78 parking=60 
 2026-12-21 11:21:32,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=75 parking=62 
+2026-12-21 11:30:02,ok,121,0,population=121 forecast=1452 road=121 weather=115 commercial=78 parking=61 
