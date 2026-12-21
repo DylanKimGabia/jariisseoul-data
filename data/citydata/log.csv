@@ -8050,3 +8050,4 @@ collected_at,status,ok,fail,message
 2026-12-21 09:20:02,ok,121,0,population=121 forecast=1452 road=121 weather=91 commercial=75 parking=61 
 2026-12-21 09:30:02,ok,121,0,population=121 forecast=1452 road=121 weather=3 commercial=74 parking=62 
 2026-12-21 09:40:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=76 parking=61 
+2026-12-21 09:50:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=76 parking=62 
