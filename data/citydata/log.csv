@@ -8377,3 +8377,4 @@ collected_at,status,ok,fail,message
 2026-12-23 15:51:26,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=81 parking=63 
 2026-12-23 16:00:03,ok,121,0,population=121 forecast=1452 road=121 weather=117 commercial=78 parking=63 
 2026-12-23 16:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=79 parking=63 
+2026-12-23 16:20:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=78 parking=62 
