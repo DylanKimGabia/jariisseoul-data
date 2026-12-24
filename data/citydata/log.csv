@@ -8588,3 +8588,4 @@ collected_at,status,ok,fail,message
 2026-12-25 03:00:03,ok,121,0,population=121 forecast=1452 road=121 weather=118 commercial=11 parking=63 
 2026-12-25 03:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=118 commercial=28 parking=60 
 2026-12-25 03:20:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=33 parking=60 
+2026-12-25 03:30:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=31 parking=63 
