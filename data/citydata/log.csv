@@ -8719,3 +8719,4 @@ collected_at,status,ok,fail,message
 2026-12-26 00:50:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=0 parking=63 
 2026-12-26 01:00:04,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=41 parking=59 
 2026-12-26 01:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=118 commercial=44 parking=63 
+2026-12-26 01:20:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=40 parking=60 
