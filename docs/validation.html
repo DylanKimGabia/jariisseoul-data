@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Validation Report</title>
+<meta name="description" content="자리있서울 실서비스 예측값 검증 (2026.12.21 ~ 12.26)">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+  :root { --ink: #1a1a1a; --sub: #555; --rule: #1a1a1a; --hair: #d9d9d9; --link: #5e35b1; --bg: #ffffff; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+         font-size: 16px; line-height: 1.8; -webkit-font-smoothing: antialiased; }
+  .wrap { display: grid; grid-template-columns: 220px minmax(0, 780px); gap: 56px; max-width: 1110px; margin: 0 auto; padding: 0 24px; }
+  nav { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 56px 0 40px; font-size: 13px; line-height: 1.6; }
+  nav .t { font-weight: 700; margin-bottom: 10px; letter-spacing: 0.02em; }
+  nav ol { list-style: none; margin: 0; padding: 0; }
+  nav a { color: var(--sub); text-decoration: none; display: block; padding: 2px 0; }
+  nav a:hover, nav a.on { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  nav ol ol { padding-left: 14px; }
+  main { padding: 56px 0 96px; min-width: 0; }
+  .title { font-size: 30px; line-height: 1.3; font-weight: 700; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .subtitle { font-size: 18px; color: var(--sub); margin: 0 0 18px; }
+  .meta { font-size: 14px; color: var(--sub); padding-bottom: 22px; border-bottom: 1px solid var(--hair); }
+  .roles { margin-top: 12px; }
+  .roles table { width: auto; border: 0; font-size: 14px; margin-top: 2px; }
+  .roles td { padding: 1px 18px 1px 0; color: var(--ink); }
+  .abstract { margin: 26px 0 8px; font-size: 15.5px; }
+  .abstract h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 6px; }
+  .kw { font-size: 14px; color: var(--sub); margin-top: 8px; }
+  section { padding-top: 28px; }
+  h2 { font-size: 22px; margin: 18px 0 8px; }
+  h3 { font-size: 17px; margin: 26px 0 6px; }
+  p { margin: 10px 0; word-break: keep-all; }
+  ul { margin: 8px 0; padding-left: 22px; } li { margin: 4px 0; word-break: keep-all; }
+  figure { margin: 22px 0; }
+  figure img { width: 100%; height: auto; display: block; }
+  figcaption, .cap { font-size: 14px; color: var(--sub); margin-top: 8px; line-height: 1.6; }
+  figcaption b, .cap b { color: var(--ink); }
+  .tbl { overflow-x: auto; margin: 16px 0 20px; }
+  .cap { margin: 0 0 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; border-top: 2px solid var(--rule); border-bottom: 2px solid var(--rule); }
+  th { font-weight: 700; text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+  td { padding: 5px 10px; vertical-align: top; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.b td { font-weight: 700; }
+  tr.sep td { border-top: 1px solid var(--hair); }
+  .katex-display { margin: 12px 0; overflow-x: auto; overflow-y: hidden; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.88em; }
+  a { color: var(--link); }
+  .refs li { font-size: 14px; margin: 6px 0; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--hair); color: var(--sub); font-size: 13px; }
+  @media (max-width: 960px) {
+    .wrap { grid-template-columns: 1fr; gap: 0; padding: 0 16px; }
+    nav { position: static; height: auto; padding: 24px 0 8px; border-bottom: 1px solid var(--hair); }
+    nav ol ol { display: none; }
+    main { padding-top: 28px; }
+    .title { font-size: 24px; }
+    p { text-align: left; }
+  }
+  .tldr { background: #f3eefc; border-radius: 6px; padding: 14px 18px; margin: 10px 0 18px; }
+  .tldr .lab { font-size: 12px; font-weight: 700; color: #7e57c2; margin-bottom: 4px; }
+  .tldr p { margin: 0; font-size: 16px; font-weight: 600; color: #2a1f3d; line-height: 1.6; text-align: left; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="t">Contents</div>
+  <ol>
+    <li><a href="#summary">Summary</a></li>
+    <li><a href="#s1">1. Validation Setup</a></li>
+    <li><a href="#s2">2. Results</a>
+      <ol>
+        <li><a href="#s2-1">2.1 Error by Horizon</a></li>
+        <li><a href="#s2-2">2.2 Probability Calibration</a></li>
+        <li><a href="#s2-3">2.3 Error by Day</a></li>
+        <li><a href="#s2-4">2.4 Error by Hour</a></li>
+        <li><a href="#s2-5">2.5 Error by Lot</a></li>
+      </ol></li>
+    <li><a href="#s3">3. Discussion</a></li>
+    <li><a href="#s4">4. Pipeline Health</a></li>
+    <li><a href="#s5">5. Next Steps</a></li>
+    <li><a href="index.html">&larr; Main Report</a></li>
+  </ol>
+</nav>
+<main>
+<h1 class="title">Live Validation Report<br>실서비스 예측값 검증 (2026.12.21 ~ 12.26)</h1>
+<p class="subtitle">운영 중인 모델이 매시 정각에 저장한 예측값을 같은 시점의 실제 빈자리와 비교한다.</p>
+<div class="meta">
+  <b>Author</b>: 김동현 · Team 자리있서울 / 2026.12.26<br>
+  Main report: <a href="index.html">Arrival-Time Parking Availability Prediction</a>
+</div>
+
+<section id="summary" class="abstract">
+  <h2>Summary</h2>
+  <div class="tldr"><div class="lab">Summary</div><p>2시간 이내 예측의 평균 오차는 4.9대로, 현재 빈자리를 그대로 쓰는 방식(12.6대)보다 61% 작아 실서비스에서도 설계대로 동작한다.</p></div>
+  <ul>
+    <li><b>1시간 뒤</b> 예측 오차는 평균 <b>4.8대</b>(총면 대비 2.3%)이며, 79%가 5대 이내로 맞았다.</li>
+    <li><b>확률 예측</b>의 Brier score는 0.0135로 오프라인 평가(0.0136)와 같은 수준을 유지했다.</li>
+    <li>오프라인 평가(1시간 뒤 3.63대) 대비 오차가 약 30% 커졌으며, <b>11월 18일 모델이 재학습 없이 운영</b>된 점과 <b>성탄절 휴일 미학습</b>이 주요 원인으로 보인다.</li>
+    <li>2시간 초과 구간(평소 패턴)은 평균 18.1대 오차로, 12월 패턴을 반영한 갱신이 필요하다.</li>
+  </ul>
+</section>
+
+<section id="s1">
+<h2>1. Validation Setup</h2>
+<div class="tldr"><div class="lab">Summary</div><p>128개 예측 시점, 56개 주차장의 예측 12만 3천 건을 같은 주차장·같은 도착 시각의 실측값과 1:1로 대응시켰다.</p></div>
+<div class="tbl"><p class="cap"><b>Table 1.</b> Validation data.</p>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>예측 저장</td><td><code>data/predictions/YYYY-MM-DD/HH00.csv</code>, 매시 정각 발행</td></tr>
+<tr><td>기간</td><td>2026.12.21 00:00 ~ 12.26 18:00 (발행 128회)</td></tr>
+<tr><td>예측 범위</td><td>주차장 56곳 × 도착 5~180분 뒤 (5분 간격 36개)</td></tr>
+<tr><td>실측값</td><td><code>data/live</code>의 수집 기록, 빈자리 = 총면 − 주차 대수</td></tr>
+<tr><td>매칭</td><td>실측이 10분 간격이라 10분 단위 도착 시각만 대응, 123,256건</td></tr>
+<tr><td>모델</td><td>LightGBM <code>20261118-0048</code> (2시간 이내), 평소 패턴 (2시간 초과)</td></tr>
+<tr><td>비교 기준</td><td>Persistence: 현재 빈자리가 도착 시점에도 같다고 가정 (기존 서비스 방식)</td></tr>
+</table></div>
+</section>
+
+<section id="s2">
+<h2>2. Results</h2>
+<h3 id="s2-1">2.1 Error by Horizon</h3>
+<div class="tldr"><div class="lab">Summary</div><p>2시간 이내에서는 모든 구간에서 기존 방식보다 오차가 43~65% 작으며, 도착 시점이 멀수록 개선 폭이 커진다.</p></div>
+<div class="tbl"><p class="cap"><b>Table 2.</b> MAE (대) by horizon. Bias &gt; 0 means over-predicting free spaces.</p>
+<table>
+<tr><th>Horizon</th><th>Method</th><th class="n">n</th><th class="n">MAE</th><th class="n">MAE / cap</th><th class="n">Persistence</th><th class="n">Improvement</th><th class="n">Bias</th><th class="n">≤ 5대</th></tr>
+<tr><td>10 ~ 30분</td><td>Model</td><td class="n">21,280</td><td class="n">2.62</td><td class="n">1.47%</td><td class="n">4.62</td><td class="n">43.2%</td><td class="n">+0.13</td><td class="n">90%</td></tr>
+<tr><td>40 ~ 60분</td><td>Model</td><td class="n">20,720</td><td class="n">4.29</td><td class="n">2.31%</td><td class="n">9.95</td><td class="n">56.9%</td><td class="n">+0.35</td><td class="n">81%</td></tr>
+<tr class="b"><td>70 ~ 120분</td><td>Model</td><td class="n">41,104</td><td class="n">6.36</td><td class="n">3.14%</td><td class="n">18.10</td><td class="n">64.9%</td><td class="n">+0.81</td><td class="n">74%</td></tr>
+<tr class="sep"><td>130 ~ 180분</td><td>Seasonal profile</td><td class="n">40,152</td><td class="n">18.09</td><td class="n">7.06%</td><td class="n">28.35</td><td class="n">36.2%</td><td class="n">+3.67</td><td class="n">49%</td></tr>
+</table></div>
+<figure><img src="assets/v1_horizon.png" alt="도착까지 남은 시간별 MAE"><figcaption><b>Figure 1.</b> MAE by horizon (10-minute grid). 1시간 뒤 4.8대, 2시간 뒤 7.4대이며, 2시간을 넘으면 평소 패턴으로 전환되어 오차가 크게 늘어난다.</figcaption></figure>
+
+<h3 id="s2-2">2.2 Probability Calibration</h3>
+<div class="tldr"><div class="lab">Summary</div><p>"3면 이상 남을 확률"은 실제 결과와 잘 맞으며, 중간 확률 구간에서만 실제보다 약 5~7%p 높게 제시한다.</p></div>
+<div class="tbl"><p class="cap"><b>Table 3.</b> Predicted probability vs observed frequency of free ≥ 3.</p>
+<table>
+<tr><th>Predicted bin</th><th class="n">n</th><th class="n">Mean predicted</th><th class="n">Observed</th></tr>
+<tr><td>≤ 50%</td><td class="n">3,541</td><td class="n">20.0%</td><td class="n">19.9%</td></tr>
+<tr><td>50 ~ 70%</td><td class="n">280</td><td class="n">63.6%</td><td class="n">56.1%</td></tr>
+<tr><td>70 ~ 90%</td><td class="n">1,126</td><td class="n">82.3%</td><td class="n">75.8%</td></tr>
+<tr><td>90 ~ 99%</td><td class="n">5,690</td><td class="n">96.5%</td><td class="n">94.9%</td></tr>
+<tr><td>&gt; 99%</td><td class="n">72,467</td><td class="n">99.9%</td><td class="n">99.9%</td></tr>
+</table></div>
+<p>Brier score는 0.0135로 오프라인 평가(Section 7.4, 0.0136)와 같다. 50~90% 구간의 과신 경향도 오프라인에서 관찰된 것과 일치한다.</p>
+
+<h3 id="s2-3">2.3 Error by Day</h3>
+<div class="tldr"><div class="lab">Summary</div><p>평일 오차는 4.0~4.5대로 안정적이나, 크리스마스 이브와 당일에 5.9~6.3대로 커졌다.</p></div>
+<figure><img src="assets/v3_daily.png" alt="요일별 MAE"><figcaption><b>Figure 2.</b> Daily MAE for horizons ≤ 120분. 진한 막대는 12/24(이브)와 12/25(성탄절)이다. 학습 기간(10/26 ~ 11/21)에 공휴일이 없어 휴일 패턴을 학습하지 못했다.</figcaption></figure>
+
+<h3 id="s2-4">2.4 Error by Hour</h3>
+<div class="tldr"><div class="lab">Summary</div><p>새벽에는 1~2대로 거의 정확하고, 퇴근 시간 18시에 9.5대로 가장 크지만 기존 방식보다는 40% 작다.</p></div>
+<figure><img src="assets/v2_hourly.png" alt="시간대별 MAE"><figcaption><b>Figure 3.</b> MAE of 1-hour-ahead forecasts by arrival hour. 출근(8~9시)과 퇴근(18~20시) 시간대에 기존 방식 대비 개선 폭이 가장 크다.</figcaption></figure>
+
+<h3 id="s2-5">2.5 Error by Lot</h3>
+<div class="tldr"><div class="lab">Summary</div><p>대수 기준 오차는 1,000면 이상 대형 주차장에서 크지만, 총면 대비로는 3% 이내다.</p></div>
+<div class="tbl"><p class="cap"><b>Table 4.</b> Lots with the largest MAE (horizon ≤ 120분).</p>
+<table>
+<tr><th>Lot</th><th class="n">Capacity</th><th class="n">MAE</th><th class="n">MAE / cap</th></tr>
+<tr><td>세종로 공영주차장</td><td class="n">1,260</td><td class="n">36.2</td><td class="n">2.9%</td></tr>
+<tr><td>반포천 공영주차장(파미에)</td><td class="n">1,186</td><td class="n">31.1</td><td class="n">2.6%</td></tr>
+<tr><td>동대문 공영주차장</td><td class="n">1,090</td><td class="n">14.9</td><td class="n">1.4%</td></tr>
+<tr><td>종묘주차장 공영주차장</td><td class="n">1,312</td><td class="n">13.1</td><td class="n">1.0%</td></tr>
+</table></div>
+<p>31~81면 규모의 소형 주차장은 평균 오차가 1대 미만이다.</p>
+</section>
+
+<section id="s3">
+<h2>3. Discussion</h2>
+<div class="tldr"><div class="lab">Summary</div><p>오프라인 대비 성능 저하는 모델 노후화와 휴일 효과로 설명되며, 최신 데이터로 재학습하면 회복될 것으로 본다.</p></div>
+<ul>
+  <li><b>Model staleness</b>: 모든 예측 파일의 <code>model_version</code>이 <code>20261118-0048</code>이다. 약 5주간 교체되지 않아 12월 연말 이용 패턴이 반영되지 않았다.</li>
+  <li><b>Holiday effect</b>: 12/24~25에 오차가 평일 대비 약 1.5배로 커졌다. 학습 데이터에 공휴일이 없다는 한계(Main report, Section 10)가 실제로 확인되었다.</li>
+  <li><b>Optimistic bias</b>: 2시간 이내 평균 bias는 +0.52대로, 빈자리를 실제보다 약간 많게 예측한다. 사용자에게는 "있다고 했는데 없는" 방향이므로 우선 보정 대상이다.</li>
+  <li><b>Seasonal profile</b>: 2시간 초과 구간의 평소 패턴은 11월 데이터로만 계산되어 bias가 +3.67대로 크다.</li>
+</ul>
+</section>
+
+<section id="s4">
+<h2>4. Pipeline Health</h2>
+<div class="tldr"><div class="lab">Summary</div><p>예측 저장은 대부분 정상 동작했으나, 6일 중 2일에 총 11시간 분량이 누락되었다.</p></div>
+<div class="tbl"><p class="cap"><b>Table 5.</b> Hourly prediction files.</p>
+<table>
+<tr><th>Date</th><th class="n">Files</th><th>Missing hours</th></tr>
+<tr><td>12/21 (월)</td><td class="n">24</td><td>-</td></tr>
+<tr><td>12/22 (화)</td><td class="n">19</td><td>14, 15, 16, 17, 19시</td></tr>
+<tr><td>12/23 (수)</td><td class="n">24</td><td>-</td></tr>
+<tr><td>12/24 (목)</td><td class="n">18</td><td>04 ~ 09시</td></tr>
+<tr><td>12/25 (금)</td><td class="n">24</td><td>-</td></tr>
+<tr><td>12/26 (토)</td><td class="n">19</td><td>- (18시 기준)</td></tr>
+</table></div>
+<p>예측 파일에는 56개 주차장만 포함되어, 학습 대상 57곳 중 1곳이 빠져 있다. 실측 수집 주기는 10분이다.</p>
+</section>
+
+<section id="s5">
+<h2>5. Next Steps</h2>
+<ol>
+  <li><b>재학습</b>: 12월 데이터를 포함해 재학습하고, 재학습 workflow가 멈춘 원인을 확인한다.</li>
+  <li><b>공휴일 변수</b>: 공휴일 및 연휴 전날 플래그를 feature로 추가한다.</li>
+  <li><b>Bias 보정</b>: 예측 빈자리에 보수적 보정(예: 하위 분위수 사용)을 적용한다.</li>
+  <li><b>평소 패턴 갱신</b>: seasonal profile을 최근 4주 기준으로 주기적으로 다시 계산한다.</li>
+  <li><b>파이프라인 점검</b>: 누락 시각의 Actions 실행 기록과 빠진 1개 주차장을 확인한다.</li>
+</ol>
+</section>
+
+<footer>Team 자리있서울, 2026. Data: Seoul Open Data Plaza. Predictions: <code>data/predictions</code>, actuals: <code>data/live</code>.</footer>
+</main>
+</div>
+</body>
+</html>
