@@ -8959,3 +8959,4 @@ collected_at,status,ok,fail,message
 2026-12-27 16:50:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=74 parking=63 
 2026-12-27 17:00:04,ok,121,0,population=121 forecast=1452 road=121 weather=118 commercial=79 parking=63 
 2026-12-27 17:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=77 parking=63 
+2026-12-27 17:20:03,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=78 parking=63 
