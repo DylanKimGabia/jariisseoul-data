@@ -9595,3 +9595,4 @@ collected_at,status,ok,fail,message
 2027-01-01 02:50:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=46 parking=63 
 2027-01-01 03:00:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=37 parking=63 
 2027-01-01 03:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=42 parking=60 
+2027-01-01 03:20:03,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=45 parking=60 
