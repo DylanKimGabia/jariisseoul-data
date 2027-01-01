@@ -9752,3 +9752,4 @@ collected_at,status,ok,fail,message
 2027-01-02 05:00:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=10 parking=63 
 2027-01-02 05:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=5 parking=61 
 2027-01-02 05:20:04,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=11 parking=61 
+2027-01-02 05:30:09,partial,118,3,population=118 forecast=1416 road=118 weather=116 commercial=5 parking=63 POI009:Expecting value: line 1 column 1 (char 0)|POI023:Expecting value: line 1 column 1 (char 0)|POI058:Expecting value: line 1 column 1 (char 0)
