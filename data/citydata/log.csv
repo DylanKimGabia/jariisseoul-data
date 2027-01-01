@@ -9750,3 +9750,4 @@ collected_at,status,ok,fail,message
 2027-01-02 04:40:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=11 parking=60 
 2027-01-02 04:50:01,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=13 parking=63 
 2027-01-02 05:00:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=10 parking=63 
+2027-01-02 05:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=5 parking=61 
