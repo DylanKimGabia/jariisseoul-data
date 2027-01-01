@@ -9643,3 +9643,4 @@ collected_at,status,ok,fail,message
 2027-01-01 10:50:02,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=59 parking=63 
 2027-01-01 11:00:01,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=61 parking=62 
 2027-01-01 11:10:01,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=65 parking=63 
+2027-01-01 11:20:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=54 parking=60 
