@@ -9810,3 +9810,4 @@ collected_at,status,ok,fail,message
 2027-01-02 14:40:03,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=80 parking=62 
 2027-01-02 14:50:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=80 parking=63 
 2027-01-02 15:00:53,ok,121,0,population=121 forecast=1452 road=121 weather=120 commercial=80 parking=63 
+2027-01-02 15:10:02,ok,121,0,population=121 forecast=1452 road=121 weather=119 commercial=54 parking=62 
